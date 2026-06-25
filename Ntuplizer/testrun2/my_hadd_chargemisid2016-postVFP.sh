@@ -1,0 +1,5 @@
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/CHARGEMISID2016-postVFP/SingleElectronF.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/CHARGEMISID2016-postVFP/SingleElectron_Run2016F/*.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/CHARGEMISID2016-postVFP/SingleElectronG.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/CHARGEMISID2016-postVFP/SingleElectron_Run2016G/*.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/CHARGEMISID2016-postVFP/SingleElectronH.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/CHARGEMISID2016-postVFP/SingleElectron_Run2016H/*.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/CHARGEMISID2016-postVFP/Data.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/CHARGEMISID2016-postVFP/SingleElectronF.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/CHARGEMISID2016-postVFP/SingleElectronG.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/CHARGEMISID2016-postVFP/SingleElectronH.root
+

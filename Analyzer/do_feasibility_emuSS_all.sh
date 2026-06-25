@@ -1,0 +1,21 @@
+sh do_feasibility_emuSS_2016-preVFP.sh
+sh do_feasibility_emuSS_2016-postVFP.sh
+sh do_feasibility_emuSS_2017.sh
+sh do_feasibility_emuSS_2018.sh
+hadd -f datacards/datacard_feasibility_emuSS_run2_tmp.root datacards/datacard_feasibility_emuSS_2016-preVFP.root datacards/datacard_feasibility_emuSS_2016-postVFP.root datacards/datacard_feasibility_emuSS_2017.root datacards/datacard_feasibility_emuSS_2018.root
+sh do_feasibility_emuSS_2022-preEE.sh
+sh do_feasibility_emuSS_2022-postEE.sh
+sh do_feasibility_emuSS_2023-preBPix.sh
+sh do_feasibility_emuSS_2023-postBPix.sh
+sh do_feasibility_emuSS_2024.sh
+sh do_feasibility_emuSS_2025.sh
+sh do_feasibility_emuSS_2026.sh
+hadd -f datacards/datacard_feasibility_emuSS_run3_tmp.root datacards/datacard_feasibility_emuSS_2022-preEE.root datacards/datacard_feasibility_emuSS_2022-postEE.root datacards/datacard_feasibility_emuSS_2023-preBPix.root datacards/datacard_feasibility_emuSS_2023-postBPix.root datacards/datacard_feasibility_emuSS_2024.root datacards/datacard_feasibility_emuSS_2025.root datacards/datacard_feasibility_emuSS_2026.root
+
+python3 add_fake_bbb.py --input=datacards/datacard_feasibility_emuSS_run2_tmp.root --output=fakesyst_emuSS_run2.root --name=run2
+python3 add_fake_bbb.py --input=datacards/datacard_feasibility_emuSS_run3_tmp.root --output=fakesyst_emuSS_run3.root --name=run3
+hadd -f datacards/datacard_feasibility_emuSS_run2.root datacards/datacard_feasibility_emuSS_run2_tmp.root fakesyst_emuSS_run2.root
+hadd -f datacards/datacard_feasibility_emuSS_run3.root datacards/datacard_feasibility_emuSS_run3_tmp.root fakesyst_emuSS_run3.root
+
+python3 Draw_feasibility_emuSS.py --year=run2
+python3 Draw_feasibility_emuSS.py --year=run3

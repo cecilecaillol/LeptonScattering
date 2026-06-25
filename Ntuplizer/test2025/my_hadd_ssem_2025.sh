@@ -1,0 +1,20 @@
+#hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonC0.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/Muon0_Run2025C*/*.root
+#hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonD0.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/Muon0_Run2025D*/*.root
+#hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonE0.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/Muon0_Run2025E*/*.root
+#hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonF0.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/Muon0_Run2025F*/*.root
+#hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonG0.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/Muon0_Run2025G*/*.root
+#hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonC1.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/Muon1_Run2025C*/*.root
+#hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonD1.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/Muon1_Run2025D*/*.root
+#hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonE1.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/Muon1_Run2025E*/*.root
+#hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonF1.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/Muon1_Run2025F*/*.root
+#hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonG1.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/Muon1_Run2025G*/*.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/Muon0.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonC0.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonD0.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonE0.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonF0.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonG0.root 
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/Muon1.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonC1.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonD1.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonE1.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonF1.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonG1.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/Muon.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/Muon0.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/Muon1.root
+
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonEGC.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonEG_Run2025C*/*.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonEGD.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonEG_Run2025D*/*.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonEGE.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonEG_Run2025E*/*.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonEGF.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonEG_Run2025F*/*.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonEGG.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonEG_Run2025G*/*.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonEG.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonEGC.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonEGD.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonEGE.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonEGF.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/SSEM2025/MuonEGG.root

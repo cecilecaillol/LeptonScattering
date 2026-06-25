@@ -1,0 +1,4 @@
+hadd -f /eos/cms/store/group/cmst3/user/ccaillol/LeptonScattering/SSEM2025_real/Muon0.root /eos/cms/store/group/cmst3/user/ccaillol/LeptonScattering/SSEM2025_real/Muon0/crab_*/2*/000*/*.root
+hadd -f /eos/cms/store/group/cmst3/user/ccaillol/LeptonScattering/SSEM2025_real/Muon1.root /eos/cms/store/group/cmst3/user/ccaillol/LeptonScattering/SSEM2025_real/Muon1/crab_*/2*/000*/*.root
+hadd -f /eos/cms/store/group/cmst3/user/ccaillol/LeptonScattering/SSEM2025_real/Muon.root /eos/cms/store/group/cmst3/user/ccaillol/LeptonScattering/SSEM2025_real/Muon0.root /eos/cms/store/group/cmst3/user/ccaillol/LeptonScattering/SSEM2025_real/Muon1.root
+hadd -f /eos/cms/store/group/cmst3/user/ccaillol/LeptonScattering/SSEM2025_real/MuonEG.root /eos/cms/store/group/cmst3/user/ccaillol/LeptonScattering/SSEM2025_real/MuonEG/crab_*/2*/000*/*.root

@@ -1,0 +1,5 @@
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2016-postVFP/DataF.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2016-postVFP/SingleElectron_Run2016F/*.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2016-postVFP/DataG.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2016-postVFP/SingleElectron_Run2016G/*.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2016-postVFP/DataH.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2016-postVFP/SingleElectron_Run2016H/*.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2016-postVFP/Data.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2016-postVFP/DataF.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2016-postVFP/DataG.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2016-postVFP/DataH.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2016-postVFP/DY.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2016-postVFP/DYLL/*.root

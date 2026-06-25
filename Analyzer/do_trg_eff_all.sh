@@ -1,0 +1,10 @@
+sh do_trg_eff_2016-preVFP.sh
+sh do_trg_eff_2016-postVFP.sh
+sh do_trg_eff_2017.sh
+sh do_trg_eff_2018.sh
+sh do_trg_eff_2022-preEE.sh
+sh do_trg_eff_2022-postEE.sh
+sh do_trg_eff_2023-preBPix.sh
+sh do_trg_eff_2023-postBPix.sh
+sh do_trg_eff_2024.sh
+sh do_trg_eff_2025.sh

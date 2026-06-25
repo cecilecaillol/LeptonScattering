@@ -1,0 +1,5 @@
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/MUEFF2022-postEE/DataE.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/MUEFF2022-postEE/*Muon_Run2022E/*.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/MUEFF2022-postEE/DataF.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/MUEFF2022-postEE/*Muon_Run2022F/*.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/MUEFF2022-postEE/DataG.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/MUEFF2022-postEE/*Muon_Run2022G/*.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/MUEFF2022-postEE/Data.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/MUEFF2022-postEE/DataE.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/MUEFF2022-postEE/DataF.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/MUEFF2022-postEE/DataG.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/MUEFF2022-postEE/DY.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/MUEFF2022-postEE/DYLL/*.root

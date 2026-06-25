@@ -1,0 +1,2 @@
+hadd -f /eos/cms/store/group/cmst3/user/ccaillol/LeptonScattering/MUEFF2024/Muon.root /eos/cms/store/group/cmst3/user/ccaillol/LeptonScattering/MUEFF2024/Muon*/crab*/26*/0*/*.root
+hadd -f /eos/cms/store/group/cmst3/user/ccaillol/LeptonScattering/MUEFF2024/DY.root /eos/cms/store/group/cmst3/user/ccaillol/LeptonScattering/MUEFF2024/DYto2Mu-2Jets_Bin-MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/crab*/26*/0*/*.root

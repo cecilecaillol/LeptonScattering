@@ -1,0 +1,5 @@
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/TRGEFF2026/DataB0.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/TRGEFF2026/JetMET0_Run2026B*/*.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/TRGEFF2026/DataD0.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/TRGEFF2026/JetMET0_Run2026D*/*.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/TRGEFF2026/DataB1.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/TRGEFF2026/JetMET1_Run2026B*/*.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/TRGEFF2026/DataD1.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/TRGEFF2026/JetMET1_Run2026D*/*.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/TRGEFF2026/Data.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/TRGEFF2026/DataB0.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/TRGEFF2026/DataD0.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/TRGEFF2026/DataB1.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/TRGEFF2026/DataD1.root 

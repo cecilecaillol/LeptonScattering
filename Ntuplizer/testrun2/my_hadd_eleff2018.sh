@@ -1,0 +1,6 @@
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2018/DataA.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2018/EGamma_Run2018A/*.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2018/DataB.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2018/EGamma_Run2018B/*.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2018/DataC.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2018/EGamma_Run2018C/*.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2018/DataD.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2018/EGamma_Run2018D/*.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2018/Data.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2018/DataA.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2018/DataB.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2018/DataC.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2018/DataD.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2018/DY.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2018/DYLL/*.root

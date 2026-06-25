@@ -1,0 +1,11 @@
+python3 ComputePUcorr.py --year=2016-preVFP
+python3 ComputePUcorr.py --year=2016-postVFP
+python3 ComputePUcorr.py --year=2017
+python3 ComputePUcorr.py --year=2018
+python3 ComputePUcorr.py --year=2022-preEE
+python3 ComputePUcorr.py --year=2022-postEE
+python3 ComputePUcorr.py --year=2023-preBPix
+python3 ComputePUcorr.py --year=2023-postBPix
+python3 ComputePUcorr.py --year=2024
+python3 ComputePUcorr.py --year=2025
+python3 ComputePUcorr.py --year=2026

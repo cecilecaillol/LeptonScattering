@@ -1,0 +1,4 @@
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2023-postBPix/DataD0.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2023-postBPix/EGamma0_Run2023*/*.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2023-postBPix/DataD1.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2023-postBPix/EGamma1_Run2023*/*.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2023-postBPix/Data.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2023-postBPix/DataD0.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2023-postBPix/DataD1.root
+hadd -f /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2023-postBPix/DY.root /eos/cms/store/cmst3/group/slowmuons/LeptonScattering/ELEFF2023-postBPix/DYLL/*.root
